@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>🧩 Төөрдөг байшин</h2>
+<canvas id="maze" width="400" height="400"></canvas>
+<p> ← ↑ ↓ → товчоор хөдөлгөнө </p>
+<script>
+const c = document.getElementById("maze");
+const ctx = c.getContext("2d");
+let x=10, y=10;
+function draw(){
+ctx.clearRect(0,0,400,400);
+ctx.fillStyle="black";
+ctx.fillRect(0,0,400,400);
+ctx.fillStyle="lime";
+ctx.fillRect(x,y,20,20);
+}
+draw();
+document.addEventListener("keydown",e=>{
+if(e.key=="ArrowUp") y-=10;
+if(e.key=="ArrowDown") y+=10;
+if(e.key=="ArrowLeft") x-=10;
+if(e.key=="ArrowRight") x+=10;
+draw();
+});
+</script>
+{% endblock %}

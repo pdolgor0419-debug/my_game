@@ -1,0 +1,42 @@
+body{
+ background:#0f172a;
+ color:white;
+ font-family:Arial;
+ text-align:center;
+}
+nav{
+padding:15px;
+background:#111827;
+display:flex;
+justify-content:space-between;
+}
+a{color:white;text-decoration:none}
+.container{padding:30px}
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+.card{
+padding:30px;
+background:#1f2937;
+border-radius:12px;
+font-size:20px;
+transition:.3s;
+}
+.card:hover{
+background:#2563eb;
+transform:scale(1.05);
+}
+input,select,button{
+padding:10px;
+margin-top:10px;
+border-radius:8px;
+border:none;
+}
+button{
+background:#2563eb;
+color:white;
+cursor:pointer;
+}
+button:hover{background:#1d4ed8;}

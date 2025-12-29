@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>🖼 Зураг таа</h2>
+<img src="https://placekitten.com/250/200">
+<form method="post">
+<input type="hidden" name="correct" value="{{correct}}">
+<input name="answer">
+<button>Илгээх</button>
+</form>
+<p>{{message}}</p>
+{% endblock %}
